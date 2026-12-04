@@ -8,4 +8,5 @@
 
 * <b> Possuir algum editor de Python, como <i>VSCODE ou PYCHARM </i> </b>
 * Instalar por meio do comando <b> PIP INSTALL NOME_BIBLIOTECA </b>  em um terminal ou outros meios, as bibliotecas do projeto.
+* <b>Executar os arquivo <i>main.py </i> para rodar todas as informações</b> ❗
 
