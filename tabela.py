@@ -326,5 +326,6 @@ tabela_alunos = pd.DataFrame(
     }
 )
 
-print(tabela_alunos)
+if __name__ == '__main__':
+  print(tabela_alunos)
 

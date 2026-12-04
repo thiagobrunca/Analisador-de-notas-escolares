@@ -1,30 +1,13 @@
-import numpy as np
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
-from tabela import tabela_alunos, media
+from grafico import grafico
+from tabela import media, tabela_alunos
 
-
-print ("\n Desempenho dos alunos: \n")
-print('----------------------------------')
-print (tabela_alunos)
-print('----------------------------------')
-print('Grafico de desempenho dos alunos: \n')
-print('----------------------------------')
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+print("\nDesempenho dos alunos:\n")
+print("----------------------------------")
+print(tabela_alunos)
+print("----------------------------------")
+print("Grafico de desempenho dos alunos:\n")
+grafico()
+print("----------------------------------")
